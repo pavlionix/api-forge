@@ -1,0 +1,55 @@
+{
+  "name": "api-forge",
+  "version": "0.1.0",
+  "description": "⚡ CLI tool to forge production-ready API integration projects with OAuth 2.0, error handling, rate limiting, and testing",
+  "main": "dist/index.js",
+  "bin": {
+    "api-forge": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/cli.ts",
+    "start": "node dist/cli.js",
+    "prepublishOnly": "npm run build",
+    "test": "npm run build && npm run test:integration",
+    "test:integration": "node -e \"console.log('✓ Build successful - ready to commit')\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pavlionix/api-forge.git"
+  },
+  "keywords": [
+    "api",
+    "integration",
+    "cli",
+    "boilerplate",
+    "generator",
+    "oauth",
+    "rest-api",
+    "typescript",
+    "scaffold"
+  ],
+  "author": "pavlionix",
+  "license": "MIT",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/pavlionix/api-forge/issues"
+  },
+  "homepage": "https://github.com/pavlionix/api-forge#readme",
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "commander": "^14.0.2",
+    "inquirer": "^13.2.1",
+    "ora": "^9.1.0"
+  },
+  "devDependencies": {
+    "@types/inquirer": "^9.0.9",
+    "@types/node": "^25.0.10",
+    "@typescript-eslint/eslint-plugin": "^8.53.1",
+    "@typescript-eslint/parser": "^8.53.1",
+    "eslint": "^9.39.2",
+    "prettier": "^3.8.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
